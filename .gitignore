@@ -1,0 +1,13 @@
+/target
+/build
+/dist
+.gradle
+/.idea
+/.vscode
+*.class
+*.jar
+*.so
+*.dylib
+*.dll
+*.log
+.DS_Store
